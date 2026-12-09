@@ -14,7 +14,7 @@ public class Tareas {
 		if(this.completada)
 			System.out.println("La tarea esta completada");
 		else
-			System.out.println("La tarea esta pendiente");
+			System.out.println("Estado: por hacer");
 	}
 	
 }
