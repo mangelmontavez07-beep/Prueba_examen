@@ -11,7 +11,10 @@ public class Tareas {
 	}
 	
 	public void MostrarTarea() {
-		System.out.println("Tarea: " + titulo + " | Estado: " + completada);
+		if(this.completada)
+			System.out.println("La tarea esta completada");
+		else
+			System.out.println("La tarea esta pendiente");
 	}
 	
 }
